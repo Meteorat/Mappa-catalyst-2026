@@ -1,0 +1,3 @@
+This app, Mappa acts like a crucial emergancy broadcast and government services system.
+using folium along with open street map to create a interactive map that instead of pinning places like restaurants in google maps, local people nearby can easily pin
+places nearby them for disasters. government services of such kind is also immediately notified when several people nearby pin the same place.
